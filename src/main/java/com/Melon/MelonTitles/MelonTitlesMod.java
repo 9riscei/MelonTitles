@@ -228,7 +228,7 @@ if (!Files.exists(RULES_FILE)) {
 rulesConfig = new RulesConfig();
 rulesConfig.guildId = "1300900710250184766";
 rulesConfig.roles.put("123456789012345678", new RoleRule("[Staff] ", "#FF5555", 100));
-rulesConfig.roles.put("987654321098765432", new RoleRule("[ATM9 Completionist] ", "#FFAA00", 50));
+rulesConfig.roles.put("987654321098765432", new RoleRule("[Example role] ", "#FFAA00", 50));
 try (Writer writer = Files.newBufferedWriter(RULES_FILE)) {
 GSON.toJson(rulesConfig, writer);
 }
